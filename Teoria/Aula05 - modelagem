@@ -1,0 +1,34 @@
+
+
+
+
+
+Objetivo da normalização:
+1- Reduzir/eliminar redundancias do banco
+2- Reduzir ou eliminar anomalias do banco
+
+Decompor, SEM PERDER DADOS, em esquemas menores
+
+Estagios da normalização
+1. Primeira forma normal ou 1N
+    A. Somente valores atômicos
+        i. Exemplo uma tabela de endereço
+
+    B. Não deve haver grupos de atributos repetidos
+    C. Existencia de chave primária
+    D.  
+
+2. Segunda forma normal ou 2N
+    A. Estar na primeira forma normal
+    B. Sem dependencias parciais
+        i. Quando existe tres colunas mas ex: Peça ou pedido, fornecedor e local fonecedor. Quando o fornecedor e local se repetem mas o numero de pedido muda, continua sendo o mesmo local e fornecedor. Para resolver, cria-se uma nova tabela e as colunas fornecedor e pedido numa mesma tabela, assim normalizando na 2N.
+3. 3N
+4. 4N (Raro)
+5. 5N (Extremamente Raro)
+6. Forma normal de Boyce-Codd (BCNF)
+
+IMPORTANTE: 
+
+
+
+

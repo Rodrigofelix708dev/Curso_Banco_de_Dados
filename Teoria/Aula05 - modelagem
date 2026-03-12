@@ -32,3 +32,8 @@ IMPORTANTE:
 
 
 
+Dependencia transitiva
+COluna NÃO CHAVE determinando outra coluna NÃO CHAVE
+
+Dependencia parcial
+Coluna depende de PARTE de uma CHAVE PRIMÁRIA COMPOSTA

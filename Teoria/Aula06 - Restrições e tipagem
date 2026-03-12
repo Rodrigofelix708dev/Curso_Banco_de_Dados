@@ -1,0 +1,3 @@
+Restrições
+
+Nome(NN) = NotNull - o campo não pode ser nulo

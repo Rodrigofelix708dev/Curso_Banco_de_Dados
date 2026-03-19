@@ -1,0 +1,14 @@
+CRUD -> conjunto de comandos que permite que a criação, escrita, atualização e exclusão de uma tabela no banco de dados.
+
+C - CREATE
+R - READ
+U - UPDATE
+D - DELETE
+
+UUID - sequencia randomica de codigos para itens numa tabela, melhora a segurança.
+
+
+Site para insersão de dados falsos no banco de dados
+https://www.mockaroo.com/
+
+OVERFLOW - Acontece quando um numero é grande demais e não cabe.

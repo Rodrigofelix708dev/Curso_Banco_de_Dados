@@ -1,0 +1,37 @@
+Select codigo, nome, preco from produto;
+-- Selecione as colunas codigo, nome e preço da tabela produto.
+
+select * from produto;
+-- Pegue/selecione toda a tabela de produto
+
+
+
+
+-- Dica-> Ao adicionar os comandos, use o select sempre por ultimo.
+
+
+select 
+from produto p
+p.preco
+ where 
+ p.preco > 2000 and p.estoque > 20
+ 
+ 
+ --produto e precos acima de e estoque
+ LIKE -- procura tudo parecido com a palavra buscada
+ ILIKE -- Ignora
+ -- Usando 'pasta%' % na buscar será-> procure extamente "pasta" e qualquer coisa que vir junto após a palavra
+
+
+ -- REGEX - é uma logica de validação
+ -- EX: a-> tecnologia b-> compras c-> vendas
+ -- começar com letra, ter 5 numeros aleatórios e os 3 ultimos digitos do cpf 
+ -- a12345395 aceito
+ --E12654965 negado
+ -- REGEX LINK - https://cs.lmu.edu/~ray/notes/regex/
+
+ Ordenar os dados
+ --
+
+ -- CAST -> mudança de formato dos dados :: dois pontos seguindos
+ 

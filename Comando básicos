@@ -1,2 +1,6 @@
 --Criando um conteiner
 -- docker run --name meu-postgres \ -e POSTGRES_PASSWORD=123456 \ -p 5432:5432 \ -d postgres
+
+
+
+-- Agregação - Processo de reduzir um conjunto de numeros para apnas um valor.

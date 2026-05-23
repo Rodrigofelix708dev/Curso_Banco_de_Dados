@@ -1,0 +1,54 @@
+Docker ps - Verifica os conteines ativos na maquina
+Docker ps -a - Verifica todos os containers na maquina
+docker rm $(docker ps -a -q) - Remove TODOS os conteiners
+
+docker run --name meu-postgres \
+  -e POSTGRES_PASSWORD=123456 \
+  -p 5432:5432 \
+  -d postgres
+
+comando básico para criar um conteiner
+
+--name meu-postgres → nome do container
+-e POSTGRES_PASSWORD=123456 → senha do usuário postgres
+-p 5432:5432 → libera a porta para acessar do seu PC
+-d → roda em segundo plano
+postgres → imagem oficial
+
+Criando o banco e usuario ao mesmo tempo.
+docker run --name meu-postgres \
+  -e POSTGRES_USER=meuuser \
+  -e POSTGRES_PASSWORD=123456 \
+  -e POSTGRES_DB=meubanco \
+  -p 5432:5432 \
+  -v postgres-data:/var/lib/postgresql/data \
+  -d postgres
+
+-v postgres-data:/var/lib/postgresql/data
+  → cria um volume e salva os dados fora do container
+
+COMANDO USADO:
+docker run --name meu-postgres \
+  -e POSTGRES_USER=admin \
+  -e POSTGRES_PASSWORD=123456 \
+  -e POSTGRES_DB=meubanco \
+  -p 5432:5432 \
+  -v postgres-data:/var/lib/postgresql/data \
+  -d postgres
+
+ACESSANDO O BANCO PELO BDeaver.
+
+Cria uma nova conexão com:
+Host: localhost
+Porta: 5432
+Database: meubanco
+Usuário: admin
+Senha: 123456
+
+Clica em Test Connection.
+
+INICIANDO OS TESTES e BANCO:
+
+Clicar em: Editor SQL
+> Novo Script SQL
+agora só começar a trabalhar.
